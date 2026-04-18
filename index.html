@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>幻境深处 | 趣味性格分析</title>
+    <!-- Use Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+SC:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="container" id="app">
+        <!-- Landing Screen -->
+        <main class="glass-card screen active" id="landing-screen">
+            <h1 class="glow-text">幻境潜意识测验</h1>
+            <p>通过几张直觉闪现的画面，揭示隐藏在你灵魂深处的真实性格原型。</p>
+            <button class="primary-btn" id="start-btn">凝视深渊，开始测试</button>
+        </main>
+
+        <!-- Quiz Screen -->
+        <main class="glass-card screen hidden" id="quiz-screen">
+            <div class="quiz-header">
+                <span class="progress-text" id="progress-text">1 / 3</span>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+            </div>
+            
+            <h2 class="question-title" id="question-title">题目加载中...</h2>
+            
+            <div class="options-grid" id="options-grid">
+                <!-- Options will be dynamically injected here -->
+            </div>
+        </main>
+
+        <!-- Loading Screen -->
+        <main class="glass-card screen hidden" id="loading-screen">
+            <div class="spinner"></div>
+            <h2 class="glow-text pulsing">正在解读你的潜意识...</h2>
+        </main>
+
+        <!-- Result Screen -->
+        <main class="glass-card screen hidden" id="result-screen">
+            <h2 class="result-title glow-text" id="result-type">吟游诗人</h2>
+            <div class="result-image-wrapper">
+                <img src="" id="result-image" alt="Result Image">
+            </div>
+            <p class="result-desc" id="result-desc">性格描述加载中...</p>
+            <button class="primary-btn" id="restart-btn">再一次，深入幻境</button>
+        </main>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
